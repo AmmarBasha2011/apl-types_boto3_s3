@@ -1,0 +1,20 @@
+{
+  "name": "types_boto3_s3",
+  "package": "types-boto3-s3",
+  "version": "1.0.0",
+  "title": "مكتبة types_boto3_s3 — مكتبة types_boto3_s3 للغة APL للغة APL",
+  "description": "مكتبة types_boto3_s3 للغة APL. كلمات عربية للغة APL تلف حزمة types_boto3_s3.",
+  "entry": "types_boto3_s3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "types-boto3-s3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "types_boto3_s3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-types_boto3_s3"
+}
