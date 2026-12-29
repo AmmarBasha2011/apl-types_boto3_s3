@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة types_boto3_s3 للغة APL
 
 مكتبة types_boto3_s3 للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `types_boto3_s3`.
